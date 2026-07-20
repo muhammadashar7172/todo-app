@@ -1,6 +1,6 @@
 import { Route, Routes } from 'react-router-dom'
 import Login from './Login/login'
-import Register from './Register/register'
+import Register from './Register/Register'
 import ForgotPassword from './Forget/Forget'
 import PageNotFound from '../../Components/PageNotFound'
 
