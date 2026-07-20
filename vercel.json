@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "installCommand": "npm install && cd todo && npm install",
+  "buildCommand": "cd todo && npm run build",
+  "outputDirectory": "todo/dist",
+  "framework": "vite",
+  "rewrites": [
+    { "source": "/api/(.*)", "destination": "/api/index.js" }
+  ],
+  "functions": {
+    "api/index.js": {
+      "includeFiles": "server/**"
+    }
+  }
+}

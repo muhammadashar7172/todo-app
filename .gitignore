@@ -1,0 +1,6 @@
+node_modules/
+dist/
+todo/dist/
+todo/node_modules/
+.env
+.vercel/
